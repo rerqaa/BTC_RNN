@@ -1,0 +1,14 @@
+tensorflow
+pandas
+numpy
+python-binance
+pandas_ta
+scikit-learn
+matplotlib
+seaborn
+joblib
+tqdm
+yfinance
+mplfinance
+numba
+optuna
