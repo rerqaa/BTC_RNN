@@ -22,7 +22,7 @@ The system combines financial technical analysis with modern machine learning te
 
 1.  **Clone the repository:**
     ```bash
-    git clone https://github.com/yourusername/BTC_RNN.git
+    git clone https://github.com/rerqaa/BTC_RNN.git
     cd BTC_RNN
     ```
 
